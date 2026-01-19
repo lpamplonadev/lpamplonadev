@@ -1,6 +1,6 @@
 # Leonardo Pamplona
 
-Back-end Developer in training, focused on Java and Spring Boot.
+Full-stack Developer in training, focused on Next.js, Typescript, Java and Spring Boot.
 
 ## 🧠 About Me
 I am currently studying and developing backend projects using Java and Spring Boot, focusing on REST API development, database modeling with PostgreSQL, and clean code practices.
@@ -8,6 +8,7 @@ I am currently studying and developing backend projects using Java and Spring Bo
 I have previous experience in software development and I am continuously improving my technical skills while building a solid professional portfolio.
 
 ## 🛠️ Technologies
+- Next.js
 - Java
 - Spring Boot
 - REST APIs
@@ -25,7 +26,7 @@ Seeking an internship opportunity in software development to apply my skills and
 ---
 
 ## 🇧🇷 Sobre Mim (PT-BR)
-Desenvolvedor back-end em formação, com foco em Java e Spring Boot.
+Desenvolvedor full-stack em formação, com foco em Next.js, Typescript, Java e Spring Boot.
 
 Atualmente desenvolvo projetos backend utilizando Java e Spring Boot, com foco na criação de APIs REST, modelagem de banco de dados com PostgreSQL e boas práticas de organização de código.
 
