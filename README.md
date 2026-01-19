@@ -1,16 +1,32 @@
-## Hi there 👋
+# Leonardo Pamplona
 
-<!--
-**lpamplonadev/lpamplonadev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Back-end Developer in training, focused on Java and Spring Boot.
 
-Here are some ideas to get you started:
+## 🧠 About Me
+I am currently studying and developing backend projects using Java and Spring Boot, focusing on REST API development, database modeling with PostgreSQL, and clean code practices.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have previous experience in software development and I am continuously improving my technical skills while building a solid professional portfolio.
+
+## 🛠️ Technologies
+- Java
+- Spring Boot
+- REST APIs
+- PostgreSQL
+- Git
+- JPA / Hibernate
+
+## 🎯 Goal
+Seeking an internship opportunity in software development to apply my skills and grow in a professional environment.
+
+## 🔗 Contact
+- LinkedIn: https://www.linkedin.com/in/lpamplonadev/
+- Email: lpamplonadev@gmail.com
+
+---
+
+## 🇧🇷 Sobre Mim (PT-BR)
+Desenvolvedor back-end em formação, com foco em Java e Spring Boot.
+
+Atualmente desenvolvo projetos backend utilizando Java e Spring Boot, com foco na criação de APIs REST, modelagem de banco de dados com PostgreSQL e boas práticas de organização de código.
+
+Busco oportunidade de estágio em desenvolvimento de software para evoluir tecnicamente e contribuir com times de tecnologia.
