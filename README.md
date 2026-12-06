@@ -1,17 +1,36 @@
 # Leonardo Pamplona
 
-Desenvolvedor full-stack com foco em construir aplicações web completas, da interface à API e ao banco de dados. Atualmente, desenvolvo o Jade’s Açaí e organizo meu portfólio para apresentar meus projetos, as decisões técnicas por trás deles e minha trajetória profissional.
+Desenvolvedor full-stack com foco em aplicações web e APIs. Trabalho com TypeScript no frontend e desenvolvo backends com Go, Java e Node.js. Gosto de acompanhar o fluxo inteiro de uma funcionalidade, da interação na tela à validação das regras de negócio e à persistência no banco.
 
-## Projetos
+Hoje, meu principal projeto é o **Jade’s Açaí**. Também estou construindo meu portfólio para reunir projetos, detalhar decisões de arquitetura e apresentar minha trajetória em um currículo online.
 
-- **Jade’s Açaí** — Loja online com cardápio integrado à API, montagem de açaí, carrinho e painel administrativo para gerenciar pedidos e catálogo. [Frontend](https://github.com/lpamplonadev/jadesacai-web) · [API](https://github.com/lpamplonadev/jadesacai-api)
-- **Portfólio** — Site pessoal em construção para reunir meus projetos e servir como currículo online. [Repositório](https://github.com/lpamplonadev/portfolio-nextjs)
+## Projetos em destaque
 
-## Tecnologias
+### Jade’s Açaí
 
-- **Frontend** — TypeScript, React, Next.js e Tailwind CSS
-- **Backend** — Go, Gin, APIs REST e PostgreSQL
-- **Ferramentas** — Git e GitHub
+Loja online em que o cliente consulta o cardápio, monta seu açaí e envia o pedido pelo carrinho. O painel administrativo permite acompanhar pedidos, atualizar suas etapas e gerenciar o catálogo.
+
+- **Frontend** com Next.js, React, TypeScript e Tailwind CSS.
+- **API REST** com Go e Gin, com PostgreSQL para armazenar o catálogo e os pedidos.
+
+[Repositório do frontend](https://github.com/lpamplonadev/jadesacai-web) · [Repositório da API](https://github.com/lpamplonadev/jadesacai-api)
+
+### Portfólio profissional
+
+Site pessoal em construção para apresentar minha trajetória e documentar cada projeto, incluindo o problema que ele resolve, as tecnologias usadas e como executá-lo localmente.
+
+[Repositório do portfólio](https://github.com/lpamplonadev/portfolio-nextjs)
+
+## Tecnologias e conhecimentos
+
+| Área | Tecnologias e práticas |
+| --- | --- |
+| Frontend | TypeScript, React, Next.js e Tailwind CSS |
+| Backend com Go | APIs REST com Gin e integração com PostgreSQL |
+| Backend com Java | APIs REST com Spring Boot e persistência com JPA/Hibernate |
+| Backend com Node.js | Conhecimentos em NestJS para estruturar APIs em módulos e em Express para implementar rotas e middlewares |
+| Dados | SQL, PostgreSQL e modelagem relacional |
+| Ferramentas | Git, GitHub e Docker |
 
 ## Contato
 
