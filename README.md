@@ -1,33 +1,18 @@
 # Leonardo Pamplona
 
-Full-stack Developer in training, focused on Next.js, Typescript, Java and Spring Boot.
+Desenvolvedor full-stack com foco em construir aplicações web completas, da interface à API e ao banco de dados. Atualmente, desenvolvo o Jade’s Açaí e organizo meu portfólio para apresentar meus projetos, as decisões técnicas por trás deles e minha trajetória profissional.
 
-## 🧠 About Me
-I am currently studying and developing backend projects using Java and Spring Boot, focusing on REST API development, database modeling with PostgreSQL, and clean code practices.
+## Projetos
 
-I have previous experience in software development and I am continuously improving my technical skills while building a solid professional portfolio.
+- **Jade’s Açaí** — Loja online com cardápio integrado à API, montagem de açaí, carrinho e painel administrativo para gerenciar pedidos e catálogo. [Frontend](https://github.com/lpamplonadev/jadesacai-web) · [API](https://github.com/lpamplonadev/jadesacai-api)
+- **Portfólio** — Site pessoal em construção para reunir meus projetos e servir como currículo online. [Repositório](https://github.com/lpamplonadev/portfolio-nextjs)
 
-## 🛠️ Technologies
-- Next.js
-- Java
-- Spring Boot
-- REST APIs
-- PostgreSQL
-- Git
-- JPA / Hibernate
+## Tecnologias
 
-## 🎯 Goal
-Seeking an internship opportunity in software development to apply my skills and grow in a professional environment.
+- **Frontend** — TypeScript, React, Next.js e Tailwind CSS
+- **Backend** — Go, Gin, APIs REST e PostgreSQL
+- **Ferramentas** — Git e GitHub
 
-## 🔗 Contact
-- LinkedIn: https://www.linkedin.com/in/lpamplonadev/
-- Email: lpamplonadev@gmail.com
+## Contato
 
----
-
-## 🇧🇷 Sobre Mim (PT-BR)
-Desenvolvedor full-stack em formação, com foco em Next.js, Typescript, Java e Spring Boot.
-
-Atualmente desenvolvo projetos backend utilizando Java e Spring Boot, com foco na criação de APIs REST, modelagem de banco de dados com PostgreSQL e boas práticas de organização de código.
-
-Busco oportunidade de estágio em desenvolvimento de software para evoluir tecnicamente e contribuir com times de tecnologia.
+[LinkedIn](https://www.linkedin.com/in/lpamplonadev/) · [E-mail](mailto:lpamplonadev@gmail.com)
